@@ -6,7 +6,7 @@ Wireless standard - CSMA/CA LAN Collision Scene Multiple Area/Collision Avoidanc
 ### WAN (Wide Area Network) - Geographically large network comprised of smaller networks like LANs. The internet is a WAN.
 
 ### MAN (Metropolitan Area Network) - A group of networks that connect a city.
-.........................................................................................................................................................................
+..................................................................................................................................................................................
 ## Network Topologies (network architectures):
 
 ### Mesh
