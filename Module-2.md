@@ -6,7 +6,7 @@ Wireless standard - CSMA/CA LAN Collision Scene Multiple Area/Collision Avoidanc
 ### WAN (Wide Area Network) - Geographically large network comprised of smaller networks like LANs. The internet is a WAN.
 
 ### MAN (Metropolitan Area Network) - A group of networks that connect a city.
-............................................................................................................................................................................................................
+.................................................................................................................................................................................
 ## Network Topologies (network architectures):
 
 ### Mesh
@@ -20,7 +20,7 @@ Devices connect to a device, like a switch, hub, or router
 
 ### Ring
 Devices connect to each other in a loop. Data typically travels in one direction. Good for P2P networks.
-............................................................................................................................................................................................................
+.................................................................................................................................................................................
 ### Hexadecimal uses characters 0-9 and a-f. One hexadecimal digit is comprised of four bits.
 
 ### MAC addresses are on layer 2, the Data-link layer, of the OSI model.
@@ -46,6 +46,6 @@ When there's a 1 for a bit in the subnet mask, that bit is assigned to the host.
 255.255.255.0/24 -> Class C. Their private addresses are 192.168.x.x
 
 There are classes D and E, but are used for multicasting and research, respectively.
-............................................................................................................................................................................................................
+.................................................................................................................................................................................
 ### Wireshark is a software for network capture
 Collects all data that enters the NIC
