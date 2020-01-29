@@ -1,3 +1,4 @@
+## Addressing
 ### Physical address - MAC address assigned to the NIC card
 ### Logical address - IP address assigned by the user, DHCP server, or APIPA server.
 Static IP - Manually entered, never changes (routers, switches, maybe a server) Harder to keep track of.
