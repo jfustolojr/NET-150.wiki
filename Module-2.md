@@ -1,3 +1,4 @@
+## Types of Networks
 ### LAN (Local Area Network) - Geographically small network not connected to outer network resources like the internet.
 Ethernet standard - CSMA/CD LAN Collision Scene Multiple Area/Collision Detection - identifies when a collision has       occurred
 
@@ -21,6 +22,7 @@ Devices connect to a device, like a switch, hub, or router
 ### Ring
 Devices connect to each other in a loop. Data typically travels in one direction. Good for P2P networks.
 .................................................................................................................................................................................
+## Addresses
 ### Hexadecimal uses characters 0-9 and a-f. One hexadecimal digit is comprised of four bits.
 
 ### MAC addresses are on layer 2, the Data-link layer, of the OSI model.
@@ -47,5 +49,6 @@ When there's a 1 for a bit in the subnet mask, that bit is assigned to the host.
 
 There are classes D and E, but are used for multicasting and research, respectively.
 .................................................................................................................................................................................
+## Wireshark
 ### Wireshark is a software for network capture
 Collects all data that enters the NIC
