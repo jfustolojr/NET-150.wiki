@@ -1,5 +1,6 @@
 ## Subnetworking Table:
 ```
+CIDR-   Subnet Mask   -   Hosts   -Usable- Increments
 /20 - 255.255.240.0   - 2^12=4096 - 4094 - x.x.16.0
 
 /21 - 255.255.248.0   - 2^11=2048 - 2046 - x.x.8.0
